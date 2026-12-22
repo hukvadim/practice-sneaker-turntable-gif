@@ -1,0 +1,8 @@
+newmtl sole
+Kd 0.92 0.91 0.86
+newmtl upper
+Kd 0.15 0.23 0.35
+newmtl collar
+Kd 0.055 0.07 0.10
+newmtl laces
+Kd 0.94 0.90 0.75
